@@ -67,6 +67,32 @@ Cómo leerlo:
 
 Los detalles de cada corrida quedan en `modelos/*.json`.
 
+## Por qué ahora: El Niño Costero
+
+La campaña que empieza coincide con un evento fuera de lo común. Según el
+[Comunicado Oficial ENFEN N.° 21-2026](https://enfen.imarpe.gob.pe/comunicados/)
+(30 de noviembre de 2026), está vigente la **Alerta de El Niño Costero**, con magnitud
+extraordinaria prevista hasta febrero de 2027 y fuerte hasta mayo.
+
+Las muestras que hay hoy son de enero a abril de 2026. Si se siguen las mismas zonas
+durante la campaña 2026-27, los datos sirven para cosas que un año cualquiera no da:
+
+- **Comparar los mismos lotes en dos campañas.** Mismo recorte, mismo sensor, mismas
+  reglas: lo que cambie entre una y otra se puede medir píxel a píxel.
+- **Tener ejemplos de condiciones raras.** Un modelo entrenado solo con años normales
+  no ha visto lotes anegados por lluvia o desborde, siembras corridas ni áreas que se
+  dejan sin sembrar. Estos eventos pasan pocas veces y casi no hay datos etiquetados.
+- **Separar agua de riego de agua de lluvia o desborde.** Para la regla de índices las
+  dos se ven igual. Es un caso difícil que conviene tener etiquetado desde ahora.
+- **Mapear daño.** Con la imagen de antes y la de después se puede estimar qué
+  superficie quedó inundada o se perdió.
+
+Lo que complica: con El Niño hay más nubes en la costa norte, y ya en una campaña
+sin alerta se perdieron cinco semanas seguidas de imágenes. Para aprovechar el
+evento hay que sumar radar (Sentinel-1) antes de que pase.
+
+Esto es un plan, no un resultado: todavía no hay ninguna muestra de la campaña 2026-27.
+
 ## Qué falta para que sea una prueba de verdad
 
 1. **Etiquetas de campo.** Alguien que conozca los lotes tiene que confirmar o
