@@ -87,8 +87,8 @@ durante la campaña 2026-27, los datos sirven para cosas que un año cualquiera 
 - **Mapear daño.** Con la imagen de antes y la de después se puede estimar qué
   superficie quedó inundada o se perdió.
 
-Lo que complica: con El Niño hay más nubes en la costa norte, y ya en una campaña
-sin alerta se perdieron cinco semanas seguidas de imágenes. Para aprovechar el
+Lo que complica: con El Niño hay más nubes en la costa norte, y ya en la campaña
+pasada se perdieron cinco semanas seguidas de imágenes. Para aprovechar el
 evento hay que sumar radar (Sentinel-1) antes de que pase.
 
 Esto es un plan, no un resultado: todavía no hay ninguna muestra de la campaña 2026-27.
