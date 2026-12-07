@@ -1,0 +1,185 @@
+{
+  "modelo": "temprano",
+  "fecha": "2026-12-06",
+  "etiquetas": [
+    "propuesta"
+  ],
+  "entrenamiento": [
+    "ferrenafe_20260130",
+    "ferrenafe_20260405",
+    "ferrenafe_20260425",
+    "lambayeque_20260130",
+    "lambayeque_20260219",
+    "mochumi_20260130",
+    "mochumi_20260219"
+  ],
+  "validacion": [
+    "ferrenafe_20260219"
+  ],
+  "parches": 150,
+  "pixeles_agua": 48838,
+  "pixeles_secon": 326,
+  "tolerancia_m": 10,
+  "final": {
+    "epoca": 15,
+    "perdida": 0.204,
+    "precision": 0.049,
+    "recall": 1.0,
+    "f1": 0.093,
+    "accuracy": 0.852,
+    "pixeles": 4135,
+    "pixeles_secon": 37
+  },
+  "historia": [
+    {
+      "epoca": 1,
+      "perdida": 0.5539,
+      "precision": 0.01,
+      "recall": 1.0,
+      "f1": 0.019,
+      "accuracy": 0.009,
+      "pixeles": 4135,
+      "pixeles_secon": 37
+    },
+    {
+      "epoca": 2,
+      "perdida": 0.3748,
+      "precision": 0.058,
+      "recall": 1.0,
+      "f1": 0.109,
+      "accuracy": 0.846,
+      "pixeles": 4135,
+      "pixeles_secon": 37
+    },
+    {
+      "epoca": 3,
+      "perdida": 0.3387,
+      "precision": 0.094,
+      "recall": 1.0,
+      "f1": 0.171,
+      "accuracy": 0.931,
+      "pixeles": 4135,
+      "pixeles_secon": 37
+    },
+    {
+      "epoca": 4,
+      "perdida": 0.2873,
+      "precision": 0.053,
+      "recall": 0.514,
+      "f1": 0.097,
+      "accuracy": 0.942,
+      "pixeles": 4135,
+      "pixeles_secon": 37
+    },
+    {
+      "epoca": 5,
+      "perdida": 0.2648,
+      "precision": 0.05,
+      "recall": 0.514,
+      "f1": 0.092,
+      "accuracy": 0.939,
+      "pixeles": 4135,
+      "pixeles_secon": 37
+    },
+    {
+      "epoca": 6,
+      "perdida": 0.3123,
+      "precision": 0.073,
+      "recall": 0.892,
+      "f1": 0.134,
+      "accuracy": 0.931,
+      "pixeles": 4135,
+      "pixeles_secon": 37
+    },
+    {
+      "epoca": 7,
+      "perdida": 0.248,
+      "precision": 0.086,
+      "recall": 1.0,
+      "f1": 0.158,
+      "accuracy": 0.902,
+      "pixeles": 4135,
+      "pixeles_secon": 37
+    },
+    {
+      "epoca": 8,
+      "perdida": 0.2215,
+      "precision": 0.066,
+      "recall": 1.0,
+      "f1": 0.124,
+      "accuracy": 0.866,
+      "pixeles": 4135,
+      "pixeles_secon": 37
+    },
+    {
+      "epoca": 9,
+      "perdida": 0.2064,
+      "precision": 0.062,
+      "recall": 1.0,
+      "f1": 0.116,
+      "accuracy": 0.856,
+      "pixeles": 4135,
+      "pixeles_secon": 37
+    },
+    {
+      "epoca": 10,
+      "perdida": 0.2115,
+      "precision": 0.063,
+      "recall": 1.0,
+      "f1": 0.118,
+      "accuracy": 0.855,
+      "pixeles": 4135,
+      "pixeles_secon": 37
+    },
+    {
+      "epoca": 11,
+      "perdida": 0.1951,
+      "precision": 0.049,
+      "recall": 1.0,
+      "f1": 0.094,
+      "accuracy": 0.812,
+      "pixeles": 4135,
+      "pixeles_secon": 37
+    },
+    {
+      "epoca": 12,
+      "perdida": 0.1665,
+      "precision": 0.046,
+      "recall": 1.0,
+      "f1": 0.088,
+      "accuracy": 0.8,
+      "pixeles": 4135,
+      "pixeles_secon": 37
+    },
+    {
+      "epoca": 13,
+      "perdida": 0.1853,
+      "precision": 0.053,
+      "recall": 1.0,
+      "f1": 0.101,
+      "accuracy": 0.837,
+      "pixeles": 4135,
+      "pixeles_secon": 37
+    },
+    {
+      "epoca": 14,
+      "perdida": 0.1868,
+      "precision": 0.051,
+      "recall": 1.0,
+      "f1": 0.097,
+      "accuracy": 0.854,
+      "pixeles": 4135,
+      "pixeles_secon": 37
+    },
+    {
+      "epoca": 15,
+      "perdida": 0.204,
+      "precision": 0.049,
+      "recall": 1.0,
+      "f1": 0.093,
+      "accuracy": 0.852,
+      "pixeles": 4135,
+      "pixeles_secon": 37
+    }
+  ]
+}

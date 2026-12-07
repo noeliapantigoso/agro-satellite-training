@@ -1,0 +1,18 @@
+{
+  "zona": "lambayeque",
+  "fecha": "2026-01-30",
+  "escena": "S2C_MSIL2A_20260130T153621_N0511_R068_T17MPN_20260130T185310",
+  "satelite": "S2C",
+  "fraccion_valida": 1.0,
+  "lon": -79.9,
+  "lat": -6.66,
+  "lado_m": 2560,
+  "resolucion_m": 10,
+  "fuente": "Contiene datos modificados de Copernicus Sentinel",
+  "propuesta": {
+    "agua_ha": 14.55,
+    "secon_ha": 0.0,
+    "secones": 0,
+    "generada": "2026-12-06"
+  }
+}

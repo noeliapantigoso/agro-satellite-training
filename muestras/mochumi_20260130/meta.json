@@ -1,0 +1,18 @@
+{
+  "zona": "mochumi",
+  "fecha": "2026-01-30",
+  "escena": "S2C_MSIL2A_20260130T153621_N0511_R068_T17MPN_20260130T185310",
+  "satelite": "S2C",
+  "fraccion_valida": 1.0,
+  "lon": -79.88,
+  "lat": -6.54,
+  "lado_m": 2560,
+  "resolucion_m": 10,
+  "fuente": "Contiene datos modificados de Copernicus Sentinel",
+  "propuesta": {
+    "agua_ha": 113.73,
+    "secon_ha": 0.05,
+    "secones": 1,
+    "generada": "2026-12-06"
+  }
+}

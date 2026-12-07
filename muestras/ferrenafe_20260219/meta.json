@@ -1,0 +1,18 @@
+{
+  "zona": "ferrenafe",
+  "fecha": "2026-02-19",
+  "escena": "S2C_MSIL2A_20260219T153631_N0512_R068_T17MPN_20260219T202215",
+  "satelite": "S2C",
+  "fraccion_valida": 1.0,
+  "lon": -79.84,
+  "lat": -6.6,
+  "lado_m": 2560,
+  "resolucion_m": 10,
+  "fuente": "Contiene datos modificados de Copernicus Sentinel",
+  "propuesta": {
+    "agua_ha": 40.98,
+    "secon_ha": 0.37,
+    "secones": 3,
+    "generada": "2026-12-06"
+  }
+}

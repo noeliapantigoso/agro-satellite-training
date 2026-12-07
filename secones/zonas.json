@@ -1,0 +1,20 @@
+{
+  "ferrenafe": {
+    "descripcion": "Valle Chancay-Lambayeque, entre Ferreñafe y Mochumí",
+    "tile": "17MPN",
+    "lon": -79.840,
+    "lat": -6.600
+  },
+  "mochumi": {
+    "descripcion": "Valle Chancay-Lambayeque, alrededores de Mochumí",
+    "tile": "17MPN",
+    "lon": -79.880,
+    "lat": -6.540
+  },
+  "lambayeque": {
+    "descripcion": "Valle Chancay-Lambayeque, norte de la ciudad de Lambayeque",
+    "tile": "17MPN",
+    "lon": -79.900,
+    "lat": -6.660
+  }
+}
